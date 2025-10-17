@@ -1,0 +1,69 @@
+Analicé la boleta “SoftwarePar_Boleta_001-001-0000004 (1).pdf” y te detallo los errores y puntos a corregir que encontré:
+
+🧾 Errores de formato o presentación
+
+Símbolo de moneda incorrecto o inconsistente
+
+Se usa el símbolo “²” en lugar del símbolo “₲” (guaraní).
+
+Ejemplo: “² 1.775.000” debería ser “₲ 1.775.000”.
+
+Duplicación de líneas en el detalle del servicio
+
+Se repite la línea del subtotal en “USD 250.00 / ² 1.775.000” dos veces.
+
+Solo una debe quedar en el detalle.
+
+Caracteres extraños en el texto “PAGADO '�”
+
+El símbolo '� indica un error de codificación o carácter no reconocido.
+
+Debería mostrarse simplemente “PAGADO”.
+
+Formato de “Exchange Rate”
+
+Aparece “1 USD = ± 7.100” con un símbolo “±” innecesario.
+
+Debería ser “1 USD = ₲ 7.100”.
+
+Espaciado y alineación
+
+Algunos campos (por ejemplo “Régimen Tributario” y “INFORMACIÓN DE PAGO”) están poco alineados, lo que afecta la legibilidad.
+
+🧮 Errores numéricos o de coherencia
+
+IVA declarado como “Exento” sin aclaración del motivo exacto
+
+Se menciona “IVA (Exento): 0.00%” y “Régimen Tributario: Servicios Digitales (Ley 125/91) - IVA Exento”.
+
+Deberías confirmar si efectivamente el servicio está exento o si debería aplicarse IVA del 10%.
+
+Redundancia entre subtotales y total
+
+Los subtotales y el total muestran el mismo valor, lo cual es correcto, pero podrías simplificar el bloque para evitar confusión (mostrar solo Total en PYG y Total en USD).
+
+📧 Errores o inconsistencias menores
+
+Correos electrónicos sin hipervínculo ni formato uniforme
+
+Ejemplo: “softwarepar.lat@gmail.com
+” podría estar con un formato clickable o sin mayúsculas.
+
+Dirección con guiones largos inconsistentes
+
+“Barrio Residencial – Carlos A. López – Itapúa – Paraguay” podría unificarse con comas:
+→ “Barrio Residencial, Carlos A. López, Itapúa, Paraguay.”
+
+Falta de punto final en el monto en letras
+
+“UN MILLON SETECIENTOS SETENTA Y CINCO MIL GUARANIES.” → debería terminar con punto.
+
+✅ Resumen de correcciones sugeridas
+Tipo	Qué corregir	Ejemplo corregido
+Moneda	Cambiar “²” por “₲”	“₲ 1.775.000”
+Codificación	Eliminar '�	“PAGADO”
+Tasa cambio	Quitar “±”	“1 USD = ₲ 7.100”
+Duplicación	Quitar segunda línea de precio	Solo una fila de “USD 250 / ₲ 1.775.000”
+IVA	Verificar exención legal	Confirmar si aplica 0% o 10%
+Dirección	Unificar formato	“Barrio Residencial, Carlos A. López, Itapúa, Paraguay”
+Monto en letras	Agregar punto final	“...GUARANIES.”
